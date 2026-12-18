@@ -12,16 +12,16 @@ namespace C50_GSat_OOP02
         public decimal weight { get; set; }
         public decimal DeliveryFee { get; set; }
 
-        public DeliveryAddress Destination { get; set; }
+      //  public DeliveryAddress Destination { get; set; }
         public virtual decimal EstimatedCost { get { return DeliveryFee + ((decimal)weight * 5); } }
 
-        public Shipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination)
+        public Shipment(string trackingCode, string description, decimal weight, decimal deliveryFee)
         {
             TrackingCode = trackingCode;
             Description = description;
             this.weight = weight;
             DeliveryFee = deliveryFee;
-            Destination = destination;
+          
         }
         public Shipment()
         {
@@ -43,7 +43,7 @@ namespace C50_GSat_OOP02
             Console.WriteLine($"Description: {Description}");
             Console.WriteLine($"Weight: {weight}");
             Console.WriteLine($"Delivery Fee: {DeliveryFee}");
-            Console.WriteLine($"Destination: {Destination}");
+            Console.WriteLine("------------------------");
         }
         public string GetTrackingCode()
         {
