@@ -45,6 +45,9 @@ namespace C50_GSat_OOP02
             Console.WriteLine($"Delivery Fee: {DeliveryFee}");
             Console.WriteLine($"Destination: {Destination}");
         }
-
+        public string GetTrackingCode()
+        {
+            return TrackingCode;
+        }
     }
 }
